@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Saved parts links: the shop's own list of where parts are bought, built as parts are
 looked up. The server never fetches a link (no crawling, and nothing for a typed URL to
 steer); the title comes from the phone's share sheet or is typed."""

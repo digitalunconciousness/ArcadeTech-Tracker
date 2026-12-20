@@ -1,3 +1,4 @@
+{#- Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. -#}
 {% macro field(f, autocomplete=None, inputmode=None, autofocus=False) %}
 {% set attrs = {} %}
 {% if autocomplete %}{% set _ = attrs.update({'autocomplete': autocomplete}) %}{% endif %}

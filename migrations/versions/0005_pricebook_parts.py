@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """price book, parts, stock ledger, vendors; drop asset.label_printed_at
 
 Revision ID: 0005_pricebook_parts

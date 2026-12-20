@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Money in and out: payments and what they pay, credit on account, reversals, refunds,
 credit memos, receipts and statements. Callers commit; an InvoiceError's message is shown
 as is.

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Customer documents for work orders, as PDFs (WeasyPrint): the claim ticket and the
 service report. Print-first: templates/docs/ + static/css/doc.css; the accent colour
 from Settings is injected as its own stylesheet, so the templates carry no inline CSS."""

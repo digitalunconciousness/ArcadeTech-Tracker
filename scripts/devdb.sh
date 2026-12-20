@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Dev Postgres 17 in a container, on 127.0.0.1:5433 only. Rootless podman on the
 # workstation, docker in a cloud session (whichever is installed; podman preferred).
 #

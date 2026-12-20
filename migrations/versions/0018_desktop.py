@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """desktop: a desktop theme per user, saved list views
 
 Revision ID: 0018_desktop

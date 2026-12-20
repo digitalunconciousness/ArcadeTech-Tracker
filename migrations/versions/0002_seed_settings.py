@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """seed the shop_setting row (data migration)
 
 Revision ID: 0002_seed_settings

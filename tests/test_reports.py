@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Dashboard, reports and the year-end package (Phase 6b). The exit test builds a synthetic
 year (taxed and untaxed invoices, a void, partial, over and bounced payments, a refund, a
 credit memo, expenses with a receipt, a purchase order, trips) and checks the year-end

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Configuration from the environment. Missing or unsafe values stop the app at startup."""
 
 import os

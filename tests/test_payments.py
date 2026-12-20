@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Money in: payments (partial, final, over), credit on account, deposits applied at issue,
 reversals, refunds, credit memos, statements, receipts, who may touch it, and a randomized
 run checking that every balance always equals what's applied."""

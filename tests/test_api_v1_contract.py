@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The v1 machine API against contract/v1/ as the specification (vendored byte-identical
 from GATBOX, which owns it). The examples are the normative description: these tests post
 examples/ingest-request.json and compare the replies against ingest-response.json, then

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """accounts: the owner's names for each kind of money, for the general-journal export
 
 Revision ID: 0023_accounts

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ArcadeTech Tracker (shop-hub): create_app() builds the Flask app."""
 
 from pathlib import Path

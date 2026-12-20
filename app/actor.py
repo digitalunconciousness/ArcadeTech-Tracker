@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Who is acting, as Postgres sees it.
 
 Every transaction the app opens starts with set_config('shop.user_id', <id>, true), the

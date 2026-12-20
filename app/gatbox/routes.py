@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """GATBOX traces for people: one trace with its chart, putting it on a job or taking it
 off, and its phase there. Everyone signed in can look; owners and techs can change."""
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every number the dashboard, reports, CSVs and the year-end package show comes from here,
 so they can't disagree.
 

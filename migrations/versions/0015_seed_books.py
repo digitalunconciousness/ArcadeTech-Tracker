@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """seed expense categories and the 2026 mileage rates (data migration)
 
 Revision ID: 0015_seed_books

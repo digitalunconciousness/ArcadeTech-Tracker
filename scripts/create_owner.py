@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Create the first owner. Everything is prompted; nothing goes on argv (it would land
 in shell history and the process list). Refuses if an active owner already exists:
 further users, the partner included, are added in Settings → Users.

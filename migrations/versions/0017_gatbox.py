@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """gatbox link: devices, rail sessions and readings (contract v1), traces on jobs
 
 Revision ID: 0017_gatbox

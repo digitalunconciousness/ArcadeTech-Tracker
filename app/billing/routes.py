@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Invoices, payments and credit memos. Owners issue, void, send and record money; viewers
 (the accountant) read; techs never see them (owner, 2026-10-12)."""
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Bank reconciliation (Phase 9c): the shop's own accounts (a wallet like Venmo counts),
 lines imported from their CSV exports, each line matched to what the app already knows
 (a payment, a refund, an expense, a purchase order, a partner's money, a sales-tax

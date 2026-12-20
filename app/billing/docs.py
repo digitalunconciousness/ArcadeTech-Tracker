@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The invoice as a document. Rendered once, at issue, into the PDF the customer gets
 (kept in the file store by sha256); the customer's /d/ page renders the same template
 from the frozen invoice rows."""

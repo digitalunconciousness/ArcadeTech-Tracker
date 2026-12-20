@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Invoices: issuing from a work order (snapshot, gapless number, frozen PDF), the freeze
 in the database, tax (off until the permit; half-up at the frozen rate when on),
 partial billing and voids, backdating, fixed prices, counter sales, who sees what, and

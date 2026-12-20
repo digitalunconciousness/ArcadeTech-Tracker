@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 import re
 
 from flask import Blueprint, jsonify, render_template, request, url_for

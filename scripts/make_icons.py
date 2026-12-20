@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Draw the app's home-screen icons (app/static/icons/icon-192.png, icon-512.png): a
 joystick in the synthwave colors. Maskable, so everything that matters sits inside the
 middle 80%. Run once after changing it; the PNGs are committed.

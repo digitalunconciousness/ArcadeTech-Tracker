@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Estimates: building, links (hash only, one document, 404 for anything else), approval
 through a link with a signature, the freeze in the database, revisions, conversion to a
 work order, and change orders."""

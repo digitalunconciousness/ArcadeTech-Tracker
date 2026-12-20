@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing: the shopping list, purchase orders, receiving, shipments. Callers commit;
 a PurchasingError's message is shown to the user as is.
 

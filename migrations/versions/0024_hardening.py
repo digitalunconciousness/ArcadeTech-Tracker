@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """hardening: audit_row's search_path ends with pg_temp; bank amounts can't be NaN;
 2FA can be required of everyone
 

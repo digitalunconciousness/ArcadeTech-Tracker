@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* App UI: GATBOX's synthwave tokens. Customer documents use their own print-first CSS. */
 
 @font-face {
@@ -99,6 +100,8 @@ a:hover { color: var(--magenta); }
 .tabs { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-bottom: 1rem; }
 
 .page { max-width: 46rem; margin: 0 auto; padding: 1rem; }
+.app-foot { max-width: 46rem; margin: 2rem auto 0; padding: 0 1rem 1rem; text-align: center; }
+.app-foot a { color: inherit; }
 
 .panel {
   background: var(--panel);
@@ -273,7 +276,7 @@ html.blurred .money { filter: blur(0.45em); }
 @media print {
   html, body { background: #fff; color: #000; }
   body::before { display: none; }
-  .topbar, .subnav, .timerbar, .search, .actions, .btn, .flash, form.filters { display: none; }
+  .topbar, .subnav, .timerbar, .search, .actions, .btn, .flash, form.filters, .app-foot { display: none; }
   .page { max-width: none; padding: 0; }
   .panel { background: none; border: none; padding: 0; margin-bottom: 1.2rem; overflow: visible; }
   .figure { border-color: #999; break-inside: avoid; }

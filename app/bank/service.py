@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Bank reconciliation (Phase 9c). The bank's own export (CSV) comes in; each line is
 matched to what the app already records, set aside, or turned into an expense; a statement
 that balances is reconciled and locked (triggers, migration 0022). Callers commit; a

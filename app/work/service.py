@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work orders, jobs, lines, time and parts. Callers commit; a WorkError's message is
 shown to the user as is.
 

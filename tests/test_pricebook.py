@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The price book: seeded services, who edits rates, job templates, labor policy and
 markup brackets."""
 

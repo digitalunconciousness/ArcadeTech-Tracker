@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Prices, margins and billable hours. Decimal only. Amounts round half-up to the cent;
 unit costs keep four places (NUMERIC(14,4)) until they become an amount."""
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The systemd units' sandbox (2026-11-17's security pass): each directive the pass added is still
 there. The values are the ones the units ship with; a change to one is a deliberate edit here too."""
 from pathlib import Path

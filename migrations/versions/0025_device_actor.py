@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """device actor: a GATBOX device acts as a user, audit_log names the device, and a jobs
 switch per device
 

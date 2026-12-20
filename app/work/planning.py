@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The desktop's planning pages (Phase 9b): the work board, a column per status with cards
 moved between them, and the dispatch calendar, appointments in a lane per tech. Both are
 shortcuts for what the work order page already does: a moved card is the status form, a

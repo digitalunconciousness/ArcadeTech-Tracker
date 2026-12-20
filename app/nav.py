@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The top navigation: six sections, each with a row of tabs, chosen by the request's
 blueprint (or endpoint, where one blueprint serves two tabs)."""
 

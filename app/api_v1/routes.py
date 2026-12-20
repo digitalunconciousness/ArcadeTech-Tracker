@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The v1 machine API: GATBOX pushes here, the hub never calls out. The wire format is
 contract/v1/README.md (vendored byte-identical from arcade-tracker); its examples are the
 spec, and tests/test_api_v1_contract.py posts them.

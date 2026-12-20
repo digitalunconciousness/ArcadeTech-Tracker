@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Parts, vendors and stock through the pages: who may do what, who sees costs, the
 count sheet, search by equivalent."""
 

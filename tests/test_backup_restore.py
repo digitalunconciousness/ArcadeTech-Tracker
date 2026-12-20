@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """backup.sh and restore_drill.sh against the test database, end to end.
 
 Needs pg_dump / pg_restore / psql at least as new as the server (17), from PATH or

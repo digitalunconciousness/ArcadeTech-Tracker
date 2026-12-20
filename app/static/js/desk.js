@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // The desktop (1024 px and up): records open beside their list, column choices, ticking
 // rows for bulk actions, and the command bar (Ctrl K) with a few keyboard shortcuts.
 // Plain JS; every feature is a shortcut for something the pages already do without it.

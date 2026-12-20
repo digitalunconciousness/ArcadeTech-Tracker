@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """customers, contacts, sites, comm log, assets, asset events
 
 Revision ID: 0003_customers_assets

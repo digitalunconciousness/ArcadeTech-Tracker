@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Invoices: issue from a work order, void, customer links. Callers commit; an
 InvoiceError's message is shown as is.
 

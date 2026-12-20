@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing (Phase 5b): the shopping list and its suggestions, Order for this job (set
 aside at once), draft POs per vendor, PO numbers at ordering, receiving (lot, move,
 receipt; the job's part is already set aside; the WO leaves Waiting on parts), FIFO

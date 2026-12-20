@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Reports for owners and viewers: each a page and a CSV (?format=csv), the P&L also a PDF,
 and the year-end package as one zip."""
 

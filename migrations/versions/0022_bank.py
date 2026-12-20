@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """bank: the shop's accounts, imported lines, matches, reconciliations
 
 Revision ID: 0022_bank

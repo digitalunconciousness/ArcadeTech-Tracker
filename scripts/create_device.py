@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Add a GATBOX device from the console and print its token, once. The same as
 Settings → Devices (the usual way, from the phone); this is for when the web UI isn't
 handy. The name is prompted, not taken from argv; the token is printed and never stored.

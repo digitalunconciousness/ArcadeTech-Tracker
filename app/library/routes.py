@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A manual's PDF, behind the login. The bytes are in the file store, which no URL reaches; this
 is the only way to them. Nothing here edits the library (that happens at the archive)."""
 

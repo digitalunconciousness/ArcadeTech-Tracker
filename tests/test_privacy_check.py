@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/privacy_check.sh and .githooks/pre-push: the shared check, byte-identical in all three
 repositories (owned by GATBOX, whose tests/test-hooks.sh covers it in full). Here: it runs
 against a throwaway repository with this repository's own paths (.githooks/privacy.conf), and

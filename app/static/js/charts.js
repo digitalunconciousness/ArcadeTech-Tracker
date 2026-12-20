@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // Charts: Chart.js (vendored) on screen, from data in each canvas's
 // data-chart attribute. Printing shows the server-drawn copy next to it instead.
 (function () {

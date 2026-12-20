@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Test session: a fresh Postgres database per run, built by the real migrations, dropped
 at the end. Never SQLite.
 

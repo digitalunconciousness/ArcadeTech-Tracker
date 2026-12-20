@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The migrations build the schema from an empty database, downgrade cleanly, and
 match the models."""
 

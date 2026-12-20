@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Parts on jobs: issued oldest lot first (one line per lot, at that lot's cost), returned
 when the line goes, customer-supplied parts, reservations, and what techs may see."""
 

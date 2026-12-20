@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Customer links and calendar feeds: /d/... The only pages anyone can open without
 signing in, so: token only (32 random bytes; the database keeps a hash), one document
 per link (an estimate, an invoice, or a customer's statement), read-only except approving or declining an

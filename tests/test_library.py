@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The game library, read-only (contract/library-v1/): the pull job against a stub archive that speaks the
 vendored contract, the copy it makes in Postgres, the asset page's game section, a manual's PDF, the
 settings and the command. The stub (tests/library_stub.py) starts from the contract's own examples and

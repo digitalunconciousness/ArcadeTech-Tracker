@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Money at the desk (Phase 9c), the billing half: invoicing many work orders in one go,
 and statements for every customer who owes or has credit.
 

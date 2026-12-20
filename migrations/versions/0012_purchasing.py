@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """purchasing: shopping list, purchase orders, receipts, shipments, carriers
 
 Revision ID: 0012_purchasing

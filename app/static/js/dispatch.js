@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // The dispatch calendar: bookings laid out by time in a lane per tech (or a column per day),
 // a work order dragged from "To schedule" onto a lane books it, a booking dragged moves it,
 // and its bottom edge makes it longer or shorter. Each change is saved, then the page

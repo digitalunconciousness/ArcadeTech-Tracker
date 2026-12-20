@@ -5,8 +5,8 @@ their machines, estimates, work orders, invoices, payments, parts and stock, pur
 expenses, mileage and the books. It's built for one shop run by two partners, on their own
 server.
 
-> The source is published for reference only. All rights reserved: see [LICENSE](LICENSE).
-> It isn't open for contributions.
+> Free software under the GNU AGPL, version 3 only, with an attribution term: see
+> [LICENSE](LICENSE) and [NOTICE](NOTICE). It isn't open for contributions.
 
 Inside the code the app, its service, paths and database are called `shop-hub` / `shop`.
 "ArcadeTech Tracker" is the business name, a setting printed on documents.
@@ -192,4 +192,9 @@ restore drill monthly.
 
 ## License
 
-All rights reserved. See [LICENSE](LICENSE).
+ArcadeTech Tracker by Greybard Diagnostic and Design is free software under the GNU Affero
+General Public License, version 3 only ([`LICENSE`](LICENSE)), with one added term under its
+section 7(b): every copy, changed or not, keeps the credit "ArcadeTech Tracker by Greybard
+Diagnostic and Design" and its link to this repository in the app pages' footer. If you run a
+modified copy for other people over a network, offer them its source. The documents are under
+CC BY 4.0. [`NOTICE`](NOTICE) has the term and the files under other licences.

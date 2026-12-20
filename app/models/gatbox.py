@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """GATBOX, the bench Pi: the devices allowed to push here, and what they push (contract
 v1, contract/v1/). A device is not a user: no session, no role, nothing a person sees.
 It authenticates with a bearer token to /api/v1 and nothing else. What it changes is made

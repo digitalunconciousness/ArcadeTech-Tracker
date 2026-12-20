@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Asset rules that touch more than one row: tags, status changes, transfers. Every change
 writes an asset_event, so an asset's history follows it across owners."""
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Saved parts links (Phase 5a): cleaning and saving a link, Android's share target, search,
 "Parts you'll buy" on an estimate (frozen with it, on the customer's page), parts the
 customer is buying on a work order (waiting on parts, Arrived), and sending links with a

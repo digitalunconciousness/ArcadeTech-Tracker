@@ -1,3 +1,4 @@
+{#- Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. -#}
 <nav class="tabs">
   <a href="{{ url_for('settings.index') }}" {% if request.endpoint == 'settings.index' %}class="active"{% endif %}>Business</a>
   <a href="{{ url_for('settings.users') }}" {% if request.endpoint.startswith('settings.user') %}class="active"{% endif %}>Users</a>

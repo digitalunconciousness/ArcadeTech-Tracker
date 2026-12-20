@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Deploy the latest main on the shop LXC. Run as root.
 #
 #   deploy.sh --check [vTAG]   read-only preflight; changes nothing

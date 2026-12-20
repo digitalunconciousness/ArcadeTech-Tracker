@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The dashboard's counts: work, money, parts and warranty, each linking to its list.
 Money figures come from figures.py; these are the counts around them."""
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A new user's desktop look is Synthwave
 
 Revision ID: 0028_desk_synthwave

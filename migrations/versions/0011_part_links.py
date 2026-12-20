@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """part links: the shop's saved parts pages, and parts the customer buys
 
 Revision ID: 0011_part_links

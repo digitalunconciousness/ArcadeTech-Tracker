@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Config refusals, response headers, and repo-wide rules (no floats, no external assets)."""
 
 import re

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The eight desktop lists: work orders, estimates, customers, assets, invoices, payments,
 parts and purchase orders. Each is a query, its columns and its filters."""
 

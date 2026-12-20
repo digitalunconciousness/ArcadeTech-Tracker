@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """TOTP (RFC 6238, 30 s steps, 6 digits) with replay protection: a code is accepted for
 the previous, current or next step, and only for a step later than the last one used."""
 
