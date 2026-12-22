@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """SQL emitted by migrations: triggers and grants. Revisions import this, so treat it as
 append-only: changing what a helper emits changes what old revisions do. Add a new helper
 instead.

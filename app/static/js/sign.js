@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // Finger signatures: <canvas data-pad> inside <form data-signature-form>, with a hidden
 // input named "signature" that gets the drawing as a PNG data URL on submit.
 (() => {

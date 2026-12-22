@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every report as a table: the page draws it, ?format=csv writes it, and the year-end
 package writes the same tables to its CSVs. Cells are raw values (Decimal, int, date,
 str) or a Link; the column kind says how the page shows them."""

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Power tables for the desktop: a list page described once (its columns, filters and
 sort), so the table, its CSV and saved views agree. Filtering and sorting happen in the
 database, from the query string, so a link or a saved view reproduces the page exactly.

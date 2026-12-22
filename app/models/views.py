@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A person's saved list views: a name for a list page's filters and sort, kept as the
 query string the page already understands."""
 

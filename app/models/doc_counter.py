@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 from sqlalchemy import CheckConstraint, Integer, SmallInteger, String, text
 from sqlalchemy.orm import Mapped, mapped_column
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """dispatch: refuse double-booking a tech, if the owner wants
 
 Revision ID: 0020_dispatch

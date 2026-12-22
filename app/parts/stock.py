@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The stock ledger. On hand is the sum of moves; no column stores a quantity.
 
 Everything here only INSERTs: the app role can't UPDATE or DELETE stock_lot or

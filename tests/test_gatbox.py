@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """GATBOX for people (Phase 7): devices in Settings, a trace's page, traces on the job and
 asset pages (phase, take off, put on), the service report's rail readings, and the console
 script. The API itself is tests/test_api_v1_contract.py."""

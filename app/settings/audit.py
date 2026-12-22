@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Settings → Audit (Phase 9b): the audit log, read back. Every change to a record the
 triggers watch, who made it and when, what changed (before → after). Owner only: the log
 holds every amount and cost. A record's History link shows the record and the rows that

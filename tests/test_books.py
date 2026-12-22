@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The books (Phase 6a): expenses with receipts (and what purchase orders spend), mileage
 at the rate in effect on the day, what partners are owed and paying it back, sales tax
 by period and recorded filings, and who may see any of it."""

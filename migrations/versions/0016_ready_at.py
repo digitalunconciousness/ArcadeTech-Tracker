@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """work_order.ready_at: when a work order first went to Ready (for turnaround)
 
 Revision ID: 0016_ready_at

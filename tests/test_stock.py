@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The stock ledger: on hand is the sum of moves, lots never go negative (the database
 says so, even under concurrency), the ledger is append-only, FIFO takes the oldest lot."""
 

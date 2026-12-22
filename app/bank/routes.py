@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Money → Bank (Phase 9c): the shop's accounts, their imported lines, matching, and
 reconciling. The owner does it all; viewers read."""
 

@@ -1,3 +1,4 @@
+{#- Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. -#}
 {# One saved link in a list: name, where, open/copy/share. `link`, `vendor`. #}
 <a href="{{ url_for('partlinks.show', link_id=link.id) }}"><strong>{{ link.title }}</strong></a>
 {% if not link.active %}<span class="badge danger">off</span>{% endif %}

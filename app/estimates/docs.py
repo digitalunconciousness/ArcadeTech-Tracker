@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The estimate as a document: the same template serves the PDF and the customer's
 /d/ page."""
 

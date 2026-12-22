@@ -657,6 +657,7 @@ name, read from GATBOX's archive with a reader token. Stacked on `phase/12-roms`
 | 2026-10-28 | Contract v1 is owned by GATBOX; one privacy check for all three; patterns in `~/.config/gatbox-family/` | Owner approved the integration plan; the patterns location decided |
 | 2026-10-08 | Photos re-encoded by Pillow (already a WeasyPrint dependency): EXIF incl. GPS dropped, rotation applied, ≤ 2560 px; stored by sha256 under `SHOP_FILES_DIR`, served only to signed-in users | A phone photo's GPS would give away a customer's house |
 | 2026-10-31 | antislop's skills vendored in all three repos: a pinned copy (MIT), no standing permissions, mode during; Synthwave is deliberate, Ledger and Graphite are filtered | Owner: "Synthwave is deliberate, the other two looks can be antisloped" |
+| 2026-12-20 | LICENSE becomes **AGPL-3.0 (version 3 or any later version)** with an attribution term under its section 7(b), in NOTICE; copyright holder **Greybard Diagnostic and Design** | Owner. Nobody uses or builds on the code without keeping the credit, and nobody runs a closed copy as a paid service (GATBOX's design note `2026-12-20-usable-by-others.md` §3) |
 
 ## Notes
 

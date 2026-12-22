@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """customer orders: when the customer ordered a part they're buying, and when it's due
 
 Revision ID: 0019_customer_orders

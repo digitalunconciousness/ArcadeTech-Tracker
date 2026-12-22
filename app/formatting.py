@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Jinja filters for money, unit costs and quantities. Decimal in, text out."""
 
 import re

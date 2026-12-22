@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """As found against as left (Phase 9b): the same rail before and after the work, as one
 chart. JSON for Chart.js on screen (charts.js, kind "overlay"), SVG for the service report
 (WeasyPrint draws it; print-first: grey for as found, the accent for as left)."""

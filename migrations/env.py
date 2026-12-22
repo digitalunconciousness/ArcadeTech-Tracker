@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Alembic environment. Migrations connect as the schema owner: MIGRATE_DATABASE_URL if
 set (prod and tests: the owner role), else the app's DATABASE_URL (a dev database where one
 role does everything)."""

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work orders and jobs: numbers, roles, the board, NTE, 3C and intake, the timer and
 labor billed from it."""
 

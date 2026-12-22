@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* The desktop (1024 px and up): a sidebar, wider pages, and each user's desktop theme
    (Ledger, Graphite, follow the system, or synthwave). Everything is inside the media
    query, so phones see exactly what they did before. Customer documents have their own
@@ -101,6 +102,8 @@
          border-radius: 3px; padding: 0 0.3rem; background: transparent; cursor: pointer; }
   .page { max-width: 96rem; padding: 1.25rem 2rem; margin: 0; }
   .shell:not(.signed-in) .page { margin: 0 auto; }
+  .app-foot { max-width: 96rem; margin: 2rem 0 0; padding: 0 2rem 1.25rem; text-align: left; }
+  .shell:not(.signed-in) .app-foot { margin: 2rem auto 0; text-align: center; }
   .timerbar { padding-left: 2rem; }
 
   /* Forms and facts read better with some width to them. */

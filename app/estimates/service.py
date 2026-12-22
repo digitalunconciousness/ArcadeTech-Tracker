@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Estimates: build, send a link, approve (link, on our phone, verbal), decline, revise,
 convert to a work order. Callers commit; an EstimateError's message is shown as is.
 

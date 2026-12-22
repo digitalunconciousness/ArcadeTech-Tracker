@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Nightly backup (shop-hub-backup.timer): the database and the file store, together.
 # A database whose signatures and frozen PDFs are gone isn't a complete record.
 #

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Reports beyond the P&L: aging, inventory value and lot trace, parts usage, labor by
 tech, job profitability, turnaround, warranty and comebacks, the 1099 reconciliation,
 partner statements. Each returns plain rows; the routes render them or write CSV."""

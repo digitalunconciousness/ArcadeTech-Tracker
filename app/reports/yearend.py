@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The year-end package: one zip with everything a tax preparer asks for, built on demand
 into a temporary file and streamed. Same tables as the report pages, same numbers as the
 dashboard (figures.py)."""

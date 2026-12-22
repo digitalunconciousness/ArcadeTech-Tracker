@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work in motion (Phase 9b): the work board (cards moved between statuses, a stale move
 refused), the dispatch calendar (book, move, swap a tech, resize, double-booking flagged or
 refused, the edit form), Settings → Audit (owner only, what changed, a record's history),

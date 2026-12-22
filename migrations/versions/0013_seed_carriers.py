@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """seed the carriers and their tracking links (data migration)
 
 Revision ID: 0013_seed_carriers

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Labor rounding, markup brackets, margins and the money filters. Pure Decimal; no
 database."""
 

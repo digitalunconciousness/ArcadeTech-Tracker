@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The desktop (Phase 9a): the theme setting and the sidebar, records rendered for the split
 pane, global search as JSON for the command bar, the power tables on the eight lists
 (filters, sort, CSV, cost columns), saved views, and bulk actions on work orders."""

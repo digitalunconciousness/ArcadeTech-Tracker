@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Last-resort 2FA reset, for when no other owner can do it from Settings → Users.
 Run on the LXC (see deploy/RUNBOOK.md). Prompts for the username; clears the user's TOTP
 and signs them out everywhere. They enroll again at next sign-in. The audit log records

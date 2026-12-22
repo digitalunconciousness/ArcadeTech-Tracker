@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Publish docs/wiki/ to the repository's GitHub wiki, exactly as it is on origin/main.
 #
 #   scripts/publish_wiki.sh          # run by the owner, from a checkout of this repo ⏸

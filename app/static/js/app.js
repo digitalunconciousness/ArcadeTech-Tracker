@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // App UI behaviour. Plain JS, no inline handlers (the CSP forbids them).
 
 // Copy buttons: <button data-copy="text">.

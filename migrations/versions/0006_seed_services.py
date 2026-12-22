@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """seed the price book's starting services, inactive at $0.00 (data migration)
 
 Revision ID: 0006_seed_services

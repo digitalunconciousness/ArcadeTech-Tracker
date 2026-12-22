@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """books: expenses, mileage, the partner ledger, sales-tax filings
 
 Revision ID: 0014_books

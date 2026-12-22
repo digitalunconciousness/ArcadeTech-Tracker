@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 from app.models.asset import ASSET_KINDS, ASSET_STATUSES, Asset, AssetEvent
 from app.models.audit import AuditLog
 from app.models.bank import (

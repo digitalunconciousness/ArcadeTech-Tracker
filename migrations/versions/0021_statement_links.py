@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """statement links: a customer link can open a customer's statement
 
 Revision ID: 0021_statement_links

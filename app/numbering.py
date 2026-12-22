@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Gapless document numbers (EST-2026-0001).
 
 issue_number() must run inside the transaction that issues the document. The UPDATE

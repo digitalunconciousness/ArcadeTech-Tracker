@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Money at the desk (Phase 9c): invoicing ready work in bulk (numbers stay gapless when
 one is refused), statements for everyone who owes (one PDF, links that open a live
 statement), bank reconciliation (import, match, reconcile, the locks), and the general

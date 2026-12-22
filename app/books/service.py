@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The books: expenses, mileage, the partner ledger and sales-tax filings. Callers commit;
 a BooksError's message is shown to the user as is.
 

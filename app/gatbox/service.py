@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """GATBOX on the hub side: what /api/v1 stores (contract v1, contract/v1/README.md) and how
 traces meet jobs.
 

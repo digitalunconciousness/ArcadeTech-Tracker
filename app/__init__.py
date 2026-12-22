@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ArcadeTech Tracker (shop-hub): create_app() builds the Flask app."""
 
 from pathlib import Path
@@ -9,6 +10,10 @@ from flask_wtf.csrf import CSRFError
 from app import actor  # noqa: F401  (registers the after_begin listener)
 from app.config import load_config
 from app.extensions import csrf, db, limiter, login_manager, migrate
+
+# The repository the footer credits (NOTICE: the attribution term under AGPL-3.0 section 7(b)).
+# A template global, since templates reference nothing off-site (test_no_external_assets).
+SOURCE_REPO = "https://github.com/digitalunconciousness/ArcadeTech-Tracker"
 
 MIGRATIONS_DIR = Path(__file__).resolve().parent.parent / "migrations"
 
@@ -113,6 +118,7 @@ def _register_hooks(app):
     app.add_template_filter(localdt, "localdt")
     for name, fn in FILTERS.items():
         app.add_template_filter(fn, name)
+    app.jinja_env.globals["SOURCE_REPO"] = SOURCE_REPO
 
     @app.context_processor
     def inject_roles():

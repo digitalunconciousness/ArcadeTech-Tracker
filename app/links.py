@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Customer links, /d/<token>: 32 random bytes, read-only, expiring and revocable. The
 database keeps only the token's sha256, so it can't open a link. One document per link:
 an estimate, an invoice, or a customer's statement."""

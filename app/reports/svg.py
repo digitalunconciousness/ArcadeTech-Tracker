@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Bar charts as SVG, drawn on the server from the same data Chart.js gets on screen: for
 the browser's print, the P&L PDF and the year-end package (WeasyPrint renders SVG).
 Print-first: black, grey and the document accent on white. Presentation attributes, not

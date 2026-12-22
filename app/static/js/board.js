@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 // The work board: drag a card to another column (or use its Move menu) and the work
 // order's status is saved, as the status form on its page would. A card carries the status
 // it was in; if someone changed it meanwhile, the server refuses and the card goes back.

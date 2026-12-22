@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Times are stored in UTC (timestamptz) and shown in SHOP_TZ."""
 
 from datetime import UTC, datetime

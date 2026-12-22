@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """iCalendar (RFC 5545) for the private appointment feeds, written by hand: a calendar
 of VEVENTs is a few lines, and a library would be one more pinned dependency.
 

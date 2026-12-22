@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The file store: SHOP_FILES_DIR/<aa>/<sha256>.<ext>, content-addressed, written
 atomically, never served without a login. backup.sh archives the whole directory.
 

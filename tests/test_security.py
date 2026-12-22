@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Regressions for the October 2026 security review: each test pins one finding's fix."""
 
 import copy

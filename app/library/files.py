@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The library's manuals: PDFs read from the archive, kept by SHA-256 in the file store
 (SHOP_FILES_DIR/<aa>/<sha256>.pdf), so the backup that already archives that directory carries
 them. No URL reaches the folder: the pages open a manual through /library/file/<sha256>, behind

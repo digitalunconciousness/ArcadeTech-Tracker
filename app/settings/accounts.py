@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Settings → Accounts (Phase 9c): the names (and numbers) the general journal uses for
 each kind of money, so the export lands in an accountant's chart of accounts as is. Only
 changes are stored; clearing a name puts the built-in one back. Two keys with the same

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The general journal for an accountant (Phase 9c): every money event in a date range as
 a balanced double entry, under account names the owner can change (Settings → Accounts;
 account_map keeps only the changes). Accrual basis, and built from the same figures as the

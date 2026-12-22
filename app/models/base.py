@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Columns every table carries. Postgres fills them, so hand-run SQL gets them too:
 created_at/updated_at default to now(), the set_updated_at() trigger maintains updated_at
 and freezes created_at/created_by, and created_by defaults to the request's shop.user_id."""
