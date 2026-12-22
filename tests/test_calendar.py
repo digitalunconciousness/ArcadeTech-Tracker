@@ -43,8 +43,10 @@ def test_appointments_and_the_feed(app, signed_in):
                                                    "city": "Testville", "region": "OK",
                                                    "active": "y"})
     site = db_query(app, "SELECT id FROM site")[0][0]
+    # a month ahead: the feed carries appointments from 60 days ago on, so a fixed date ages out
+    day = (datetime.now(UTC) + timedelta(days=30)).date()
     resp = owner.post(f"/work/{wo_id}/appointments", data={
-        "starts_at": "2026-10-09T09:30", "minutes": "90", "site_id": str(site),
+        "starts_at": f"{day}T09:30", "minutes": "90", "site_id": str(site),
         "users": [str(tech.user["id"])], "note": "Bring the flyback"})
     assert resp.status_code == 302
     assert db_query(app, "SELECT status FROM work_order") == [("scheduled",)]
@@ -64,7 +66,8 @@ def test_appointments_and_the_feed(app, signed_in):
     assert "SUMMARY:WO-" in ics and "Starlite Lanes Test" in ics
     assert "100 Main St\\, Testville OK" in ics and "Bring the flyback" in ics
     # Pacific/Kiritimati is UTC+14: 09:30 there is 19:30 the day before in UTC
-    assert "DTSTART:20261008T193000Z" in ics and "DTEND:20261008T210000Z" in ics
+    eve = (day - timedelta(days=1)).strftime("%Y%m%d")
+    assert f"DTSTART:{eve}T193000Z" in ics and f"DTEND:{eve}T210000Z" in ics
     # not on the owner's feed: they aren't on it
     owner_page = text(owner.post("/account/calendar"))
     owner_token = re.search(r"/d/cal/([A-Za-z0-9_-]{43})\.ics", owner_page).group(1)
