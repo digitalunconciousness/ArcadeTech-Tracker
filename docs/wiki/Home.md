@@ -26,3 +26,4 @@ and how it's built is in the
 - [Settings](Settings): what each tab holds
 - [GATBOX](GATBOX): traces from the bench rig
 - [Questions](Questions): "why can't I…?", and what to do about it
+- [License](License): the AGPL, the credit, and what a changed copy has to keep

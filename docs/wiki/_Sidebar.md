@@ -11,3 +11,4 @@
 - [Settings](Settings)
 - [GATBOX](GATBOX)
 - [Questions](Questions)
+- [License](License)
