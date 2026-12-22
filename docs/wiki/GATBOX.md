@@ -1,7 +1,7 @@
 # GATBOX
 
-GATBOX is the bench test rig, a Raspberry Pi that records power-rail traces. It posts them
-to the app.
+GATBOX is the bench rig I built: a Raspberry Pi that records a machine's power rails overnight,
+among other things. It posts those traces to the app, so the readings end up on the job.
 
 1. Add the rig under [Settings](Settings) → Devices and give it the token, which is shown
    once. Under the device, **Acts as and jobs**: pick the person its changes are made as
@@ -17,7 +17,7 @@ repository under
 
 ## The game library
 
-Once the archive is set up (the owner does this; see the RUNBOOK), an asset that names a game
+Once the archive is set up (whoever runs the server does this; see the RUNBOOK), an asset that names a game
 (its **Manuals key**, like `widget-wars`) shows **Manual and limits** on its page: the game's
 documents, which open in the browser behind your sign-in, the rail limits written down from the
 manual, and a few facts such as fuse values. It is a read-only copy, refreshed every ten minutes,
