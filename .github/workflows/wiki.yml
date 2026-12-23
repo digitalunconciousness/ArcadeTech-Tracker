@@ -1,0 +1,46 @@
+name: wiki
+
+# Publishes docs/wiki/ to the repository's wiki whenever a merge to main changes it, and by
+# hand from the Actions tab. The wiki is a copy: its pages are edited here, through a pull
+# request, and each run replaces the wiki's content with them, removing pages no longer in
+# docs/wiki/. scripts/publish_wiki.sh does the same from a checkout, for a run by hand.
+# The first time, save any page on the Wiki tab so the wiki repository exists.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/wiki/**"
+      - ".github/workflows/wiki.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write          # the wiki is written with the repository's own token
+
+concurrency:
+  group: wiki
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Copy docs/wiki/ to the wiki
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" wiki \
+            || { echo "::error::No wiki yet: save any page on the Wiki tab, then run this again."; exit 1; }
+          find wiki -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R docs/wiki/. wiki/
+          cd wiki
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The wiki already matches docs/wiki/."
+            exit 0
+          fi
+          TZ=UTC git commit -m "Publish docs/wiki/ from main at ${GITHUB_SHA::7}"
+          git push

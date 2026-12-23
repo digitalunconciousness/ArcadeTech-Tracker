@@ -4,6 +4,9 @@
 #
 #   scripts/publish_wiki.sh          # run by the owner, from a checkout of this repo ⏸
 #
+# The wiki workflow (.github/workflows/wiki.yml) does this on every merge that changes
+# docs/wiki/; this script is for a run by hand from a checkout that can push to the wiki.
+#
 # The wiki is a git repository of its own (<repo>.wiki.git). Nothing pushed there passes
 # the pre-push privacy check, so its pages only ever come from origin/main, which has:
 # edit docs/wiki/ through a pull request, merge it, then run this. Pages made or edited
