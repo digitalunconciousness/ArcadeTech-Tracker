@@ -165,15 +165,12 @@ Tests and seed data are synthetic.
 ### The wiki
 
 The wiki's pages are in `docs/wiki/`, so they're reviewed and privacy-checked like
-everything else. Change them through a pull request. Once it's merged, publish them:
-
-```
-scripts/publish_wiki.sh
-```
-
-It copies `docs/wiki/` exactly as it is on `origin/main` into the wiki repository,
-replacing pages edited on GitHub and removing pages that are gone. The first time, save
-any page on the Wiki tab so the wiki repository exists.
+everything else. Change them through a pull request. When it's merged, the `wiki`
+workflow (`.github/workflows/wiki.yml`) publishes them: it copies `docs/wiki/` exactly as
+it is on `main` into the wiki repository, replacing pages edited on GitHub and removing
+pages that are gone. It can also be run by hand from the Actions tab, and
+`scripts/publish_wiki.sh` does the same from a checkout with push access. The first time,
+save any page on the Wiki tab so the wiki repository exists.
 
 ## Deploying
 

@@ -353,6 +353,10 @@ push/PR → owner deploys (⏸).
         (merged)
   - [ ] ⏸ Repo Settings → Features: Wikis on, "Restrict editing to collaborators only";
         save a first page on the Wiki tab; then `scripts/publish_wiki.sh`
+  - [x] The `wiki` workflow (`.github/workflows/wiki.yml`) publishes `docs/wiki/` on every
+        merge to main that changes it, and by hand from the Actions tab: the owner works only
+        in cloud sessions, which can't push to the wiki (2026-12-23). The script stays for a
+        run by hand.
 - **Fix: deploy under a missing locale** (branch `phase/9-locale-fix`)
   - [x] `deploy.sh --check` failed "flask db heads" with an ASCII UnicodeDecodeError on the
         LXC (2026-10-14): Alembic reads `alembic.ini` with the locale's own encoding
